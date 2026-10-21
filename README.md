@@ -1,13 +1,6 @@
 <div align="center">
 
-<br>
-
-<sub>RÉALISÉ PAR &nbsp;·&nbsp; DIRECTED BY</sub>
-
-# PHILIPPE VERLAIN
-
-**Intégrateur web &nbsp;·&nbsp; Monteur vidéo**<br>
-<sub>Web developer &nbsp;·&nbsp; Video editor</sub>
+<img src="./generique.svg" width="860" alt="Réalisé par Philippe Verlain, intégrateur web et monteur vidéo. Directed by Philippe Verlain, web developer and video editor.">
 
 <br>
 
