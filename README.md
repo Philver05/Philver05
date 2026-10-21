@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./generique.svg" width="860" alt="Réalisé par Philippe Verlain, intégrateur web et monteur vidéo. Directed by Philippe Verlain, web developer and video editor.">
+<img src="./generique/00-ouverture.svg" width="860" alt="Réalisé par Philippe Verlain, intégrateur web et monteur vidéo. Directed by Philippe Verlain, web developer and video editor.">
 
 <br>
 
@@ -12,93 +12,24 @@ I obsess over details: the animation that lands at the right moment, the interac
 
 <br>
 
-━━━━━━━━━━━━━━━━━━━━━━━━
-
-<br>
-
-<sub>AU GÉNÉRIQUE &nbsp;·&nbsp; IN THE CREDITS</sub>
-
-## BUNKER ROUGE
-
-*Une borne de cinéma : réservations, billets QR, assistant IA et quiz de 998 questions.*<br>
-<sub>A cinema kiosk with bookings, QR tickets, an AI assistant and a 998-question quiz.</sub>
-
-| <sub>RÔLE &nbsp;·&nbsp; ROLE</sub> | <sub>NOM &nbsp;·&nbsp; NAME</sub> |
-|--:|:--|
-| Développement de la borne et du quiz<br><sub>Kiosk and quiz development</sub> | **Philippe Verlain** |
-| Serveur, base de données, caisse, banque de questions<br><sub>Server, database, checkout, question bank</sub> | **Philippe Verlain** |
-| Design et intégration des écrans<br><sub>Screen design and integration</sub> | Mathys |
-| Animation de l'écran de veille<br><sub>Screensaver animation</sub> | Olivier |
-| Données des films<br><sub>Film data</sub> | TMDB |
-
-<sub>TOURNÉ AVEC &nbsp;·&nbsp; SHOT WITH</sub><br>
-JavaScript · Vercel · Turso · API Claude · API TMDB
+<a href="https://bunker-rouge-nine.vercel.app"><img src="./generique/01-bunker-rouge.svg" width="860" alt="Bobine 1, Bunker Rouge : une borne de cinéma qui gère les réservations, les billets QR, un assistant IA et un quiz de 998 questions. Borne, quiz, serveur, caisse et base de données : Philippe Verlain. Design et intégration des écrans : Mathys. Animation de l'écran de veille : Olivier. Données des films : TMDB."></a>
 
 **[Voir en salle](https://bunker-rouge-nine.vercel.app)** &nbsp;·&nbsp; **[Watch in English](https://bunker-rouge-nine.vercel.app/?lang=en)**
 
-<sub>Projet multimédia 4 &nbsp;·&nbsp; TIM &nbsp;·&nbsp; 2026</sub>
-
 <br>
 
-## PINEAPPLE
-
-*Le voyage d'un téléphone.*<br>
-<sub>The journey of a phone.</sub>
-
-Une boutique fictive vend un téléphone. Après l'achat, « Suivre ma commande » remonte son voyage à rebours, jusqu'aux mines.<br>
-<sub>A fictional shop sells a phone. After checkout, "Track my order" rewinds its journey all the way back to the mines.</sub>
-
-| <sub>RÔLE &nbsp;·&nbsp; ROLE</sub> | <sub>NOM &nbsp;·&nbsp; NAME</sub> |
-|--:|:--|
-| Code<br><sub>Code</sub> | **Philippe Verlain**, Mouhamed |
-| Graphisme<br><sub>Graphic design</sub> | Luego, Mathys |
-| Thème imposé<br><sub>Assigned theme</sub> | « Fragile équilibre » |
-
-<sub>TOURNÉ AVEC &nbsp;·&nbsp; SHOT WITH</sub><br>
-HTML · CSS · JavaScript · D3 · i18next
+<a href="https://pineapple-webjam.vercel.app"><img src="./generique/02-pineapple.svg" width="860" alt="Bobine 2, Pineapple : le voyage d'un téléphone. Une boutique fictive vend un téléphone, puis « Suivre ma commande » remonte son voyage jusqu'aux mines. Code : Philippe Verlain et Mouhamed. Graphisme : Luego et Mathys. Thème imposé : Fragile équilibre."></a>
 
 **[Voir en salle](https://pineapple-webjam.vercel.app)** &nbsp;·&nbsp; **[Watch in English](https://pineapple-webjam.vercel.app/en)**
 
-<sub>Webjam &nbsp;·&nbsp; Projet multimédia 4 &nbsp;·&nbsp; TIM &nbsp;·&nbsp; 2026</sub>
-
 <br>
 
-━━━━━━━━━━━━━━━━━━━━━━━━
+<img src="./generique/03-fiche-technique.svg" width="860" alt="Fiche technique. Image : HTML, CSS, JavaScript, React, Next.js, Tailwind CSS, Motion. Décors : Figma, Illustrator, Photoshop. Montage : After Effects, Remotion. Machinerie : Git, Vite, Vercel, Firebase, Turso, WordPress. Assistance : Claude, Cursor.">
 
-<br>
+<br><br>
 
-<sub>FICHE TECHNIQUE &nbsp;·&nbsp; TECH SPECS</sub>
-
-| <sub>POSTE &nbsp;·&nbsp; DEPARTMENT</sub> | <sub>OUTILS &nbsp;·&nbsp; TOOLS</sub> |
-|--:|:--|
-| Image<br><sub>Front-end</sub> | HTML · CSS · JavaScript · React · Tailwind CSS · Motion |
-| Décors<br><sub>Design</sub> | Figma · Illustrator · Photoshop |
-| Montage<br><sub>Editing and motion</sub> | After Effects |
-| Machinerie<br><sub>Tooling</sub> | Git · Vite · Vercel · Firebase · Turso · WordPress |
-| Assistance<br><sub>AI assistance</sub> | Claude · Cursor |
-
-<br>
-
-━━━━━━━━━━━━━━━━━━━━━━━━
-
-<br>
-
-<sub>PROCHAINE SÉANCE &nbsp;·&nbsp; NEXT SCREENING</sub>
-
-Je suis disponible pour un stage dès mars 2027.<br>
-<sub>I am available for an internship starting March 2027.</sub>
+<a href="https://verlain-portfolio.web.app"><img src="./generique/04-fin.svg" width="860" alt="Fin. Chaque plan compte. Disponible pour un stage dès mars 2027. Lien vers le portfolio."></a>
 
 **[Portfolio](https://verlain-portfolio.web.app)**
-
-<br>
-
-## FIN
-
-<sub>THE END</sub>
-
-*Chaque plan compte.*<br>
-<sub>Every shot counts.</sub>
-
-<br>
 
 </div>
